@@ -1,0 +1,15 @@
+bin/
+obj/
+*.user
+.vs/
+.idea/
+.vscode/
+[Dd]ebug/
+[Rr]elease/
+*.nupkg
+project.lock.json
+.DS_Store
+Thumbs.db
+docker-compose.override.yml
+secrets.json
+TestResults/
